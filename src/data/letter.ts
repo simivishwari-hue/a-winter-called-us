@@ -1,10 +1,4 @@
 
-/**
- * ============================================================
- * EDITABLE NEW YEAR 2027 LETTER — FROM SANSII TO PURU
- * ============================================================
- */
-
 export interface NewYearLetter {
   title: string;
   dateLabel: string;
@@ -63,4 +57,4 @@ export const NEW_YEAR_LETTER: NewYearLetter = {
 
   psNote:
     'P.S. If you reached this letter without finding the Secret Attic, WHAT WERE YOU EVEN DOING IN EVERFROST?? 😭 Go explore properly, visit the Memory Shop and obviously say hi to Mr. Fluff. He has been waiting for you. Also, take this little town with you in your memories, okayyy? HAPPY NEW YEAR AGAINNNN!! 🐻‍❄️💌❄️',
-};
+}
